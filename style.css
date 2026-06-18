@@ -1,0 +1,141 @@
+@font-face {
+    font-family: 'ByteBounce', 'Agency FB';
+    src: url('fonts/ByteBounce.woff2') format('woff2'), url('fonts/ByteBounce.woff') format('woff'), url('fonts/ByteBounce.ttf') format('truetype');
+    font-weight: lighter;
+}
+
+
+body {
+    background-image:url('BG.png');
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.atm-container {
+    width: 400px;
+    background-color: #a9a284;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 30px 60px #000000;
+    text-align: center;
+    border: 5px solid black;
+}
+
+.atm-title {
+    color: #564615;
+    font-family: 'ByteBounce', 'Agency FB';
+    font-size: 45px;
+}
+
+.atm-screen {
+    font-family: 'ByteBounce', 'Agency FB';
+    font-size: 30px;
+    background-color: #d1c49e;
+    border: 3px solid #222;
+    padding: 10px 6px;
+    width: 95%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+
+#screen-text {
+    color: #1c2826;
+    margin: 10px;
+    font-size: 28px;
+}
+
+.input-section {
+    margin-bottom: 15px;
+    width: 95%;
+
+}
+
+#atm-input {
+    font-family: 'ByteBounce', 'Agency FB';
+    font-size: 24px;
+    background-color: #d1c49e; 
+    width: 100%;
+    padding: 10px 6px;
+    text-align: center;
+    border: 3px solid #000000;
+}
+
+.keypad-container {
+    width: 70%;
+    margin-right: 10px;
+}
+
+.keypad-row {
+    display: flex;
+    justify-content: space-between;
+    height: 23%;
+    margin-bottom: 2%;
+}
+
+.btn-key, .btn-clear, .btn-enter {
+    font-family: 'ByteBounce', 'Agency FB';
+    font-size: 30px;
+    width: 32%;
+    padding: 10px 0;
+    border-radius: 5px;
+    border: 0px;
+}
+
+.btn-key {
+    background-color: #2a2929;
+    color: #e0e0e0;
+}
+
+.btn-clear {
+    background-color: #ff4d4d;
+    color: #fffafa;
+}
+
+.btn-enter {
+    background-color: #4caf50;
+    color: white;
+}
+
+/* Action Section Styles */
+.action-container {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+.btn-action {
+    font-family: 'ByteBounce', 'Agency FB';
+    font-size: 22px;
+    background-color: #373126;
+    width: 100%;
+    height: 30%;
+    color: white;
+    border: none;
+    border-radius: 5px;
+
+}
+
+.fullkeyboard{
+    display: flex;
+    height: 200px;
+    width: 101%;
+}
+
+button:hover{
+    opacity: 0.7;
+}
+
+button:disabled {
+    background-color: #cccccc;
+    color: #cccccc;
+
+}

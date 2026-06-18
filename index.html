@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple ATM Machine</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./LOGO.png">
+</head>
+<body>
+    <div class="atm-container">
+        <p class="atm-title">College Bank ATM</p>
+        <div class="atm-screen">
+            <p id="screen-text">Welcome! Please enter your PIN to begin.</p>
+        </div>
+        <div class="input-section">
+            <input type="password" id="atm-input" placeholder="Enter PIN / Amount" readonly>
+        </div>
+
+
+        <div class="fullkeyboard">
+        <div class="keypad-container">
+            <div class="keypad-row">
+                <button class="btn-key" onclick="pressNum(1)">1</button>
+                <button class="btn-key" onclick="pressNum(2)">2</button>
+                <button class="btn-key" onclick="pressNum(3)">3</button>
+            </div>
+            <div class="keypad-row">
+                <button class="btn-key" onclick="pressNum(4)">4</button>
+                <button class="btn-key" onclick="pressNum(5)">5</button>
+                <button class="btn-key" onclick="pressNum(6)">6</button>
+            </div>
+            <div class="keypad-row">
+                <button class="btn-key" onclick="pressNum(7)">7</button>
+                <button class="btn-key" onclick="pressNum(8)">8</button>
+                <button class="btn-key" onclick="pressNum(9)">9</button>
+            </div>
+            <div class="keypad-row">
+                <button class="btn-clear" onclick="clearInput()">Clear</button>
+                <button class="btn-key" onclick="pressNum(0)">0</button>
+                <button class="btn-enter" onclick="submitInput()">Enter</button>
+            </div>
+        </div>
+        <div class="action-container">
+            <button class="btn-action" id="btn-balance" onclick="checkBalance()" disabled>Check</button>
+            <button class="btn-action" id="btn-deposit" onclick="depositMoney()" disabled>Deposit</button>
+            <button class="btn-action" id="btn-withdraw" onclick="withdrawMoney()" disabled>Withdraw</button>
+        </div>
+    </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
